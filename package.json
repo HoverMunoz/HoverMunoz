@@ -1,0 +1,28 @@
+{
+  "name": "hoverm-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "parse-cv": "node scripts/parse-cv.js"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^8.0.0",
+    "react-tsparticles": "^2.0.0",
+    "tsparticles": "^2.9.3",
+    "clsx": "^1.2.1",
+    "axios": "^1.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.1.0",
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "pdf-parse": "^1.1.1",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
